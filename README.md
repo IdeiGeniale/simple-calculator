@@ -4,13 +4,13 @@ A simple (standard) calculator with no bloat.
 ## How to Use
 Download and run the executable file for your platform. (For Mac, compile the app yourself)
 
-## Prerequesties
+## Prerequisites
 To compile this project yourself (very easy), you will need:
-- Python (recommended 3.11 or later)
+- Python 3.11 or later (recommended)
 - ast, tkinter and operator (these libraries are present in standard Python installs.)
 - AppImageTool (if you are on Linux and you want to compile the code into an AppImage, which is optional)
 
-**How to compile on Windows, Mac and Linux (assuming you already have pyinstaller installed):**
+**How to compile on Windows, macOS and Linux (assuming you already have pyinstaller installed):**
 
 Windows (.exe):
 ``` pyinstaller --onefile --windowed calc.py ```
@@ -31,4 +31,4 @@ cd /path/to/your/folder && mkdir -p simple-calculator.AppDir/usr/bin && cp dist/
 ```
 
 ## Licensing
-This program is licensed under the GNU General Public License, which allows you to to copy, inspect, change and redistribute my code, but you will need to credit me, but you will need to redistribute it with the same license, and you aren't allowed to add extra restrictions (like NDAs). I am also not legally responsible for anyone that gets infected by a third-party's modified version of my code. You also need to keep the license text and copyright notices present.
+This program is licensed under the GNU General Public License, which allows you to copy, inspect, change and redistribute my code, but you will need to credit me, but you will need to redistribute it with the same license, and you aren't allowed to add extra restrictions (like NDAs). I am also not legally responsible for anyone that gets infected by a third-party's modified version of my code. You also need to keep the license text and copyright notices present.
