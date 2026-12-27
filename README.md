@@ -27,7 +27,7 @@ python -m PyInstaller --onefile --windowed calc.py
 
 **(optional) compile the code into a Linux .AppImage file (you need to have AppImageTool installed):**
 ```
-cd /path/to/your/folder && mkdir -p simple-calculator.AppDir/usr/bin && cp dist/calc simple-calculator.AppDir/usr/bin/calc && printf '#!/bin/bash\nHERE="$(dirname "$(readlink -f "$0")")"\nexec "$HERE/usr/bin/calc" "$@"\n' > simple-calculator.AppDir/AppRun && chmod +x simple-calculator.AppDir/AppRun && printf '[Desktop Entry]\nName=Simple Calculator\nComment=A simple calculator made with Python and Tkinter\nExec=calc\nType=Application\nCategories=Utility;Calculator;\nTerminal=false\n' > simple-calculator.AppDir/simple-calculator.desktop && ARCH=x86_64 appimagetool simple-calculator.AppDir simple-calculator-x86_64.AppImage
+cd /path/to/your/folder && source ~/Downloads/pyinstaller-env/bin/activate && python -m PyInstaller --onefile --windowed calc.py && mkdir -p simple-calculator.AppDir/usr/bin && cp dist/calc simple-calculator.AppDir/usr/bin/calc && printf '#!/bin/bash\nHERE="$(dirname "$(readlink -f "$0")")"\nexec "$HERE/usr/bin/calc" "$@"\n' > simple-calculator.AppDir/AppRun && chmod +x simple-calculator.AppDir/AppRun && printf '[Desktop Entry]\nName=Simple Calculator\nComment=A simple calculator made with Python and Tkinter\nExec=calc\nType=Application\nCategories=Utility;Calculator;\nTerminal=false\n' > simple-calculator.AppDir/simple-calculator.desktop && ARCH=x86_64 appimagetool simple-calculator.AppDir simple-calculator-x86_64.AppImage
 ```
 
 ## Licensing
